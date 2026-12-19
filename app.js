@@ -31,7 +31,7 @@ const products = [
     {
         id: 3,
         brand: "URBAN THEORY",
-        name: "Premium Graphic T-Shirt",
+        name: "Premium T-Shirt",
         price: 899,
         mrp: 1399,
         image: "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=750&q=85",
@@ -81,7 +81,7 @@ const products = [
     {
         id: 8,
         brand: "ATELIER STUDIO",
-        name: "Minimal Cotton T-Shirt",
+        name: "Minimal Cotton Shirt",
         price: 849,
         mrp: 1299,
         image: "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=750&q=85",
