@@ -1,6 +1,7 @@
 # Cotton & Co. 
 
 A modern, responsive fashion e-commerce storefront.
+**Live Demo:** https://cotton-and-co.netlify.app/#home
 
 ## Features
 
