@@ -1,11 +1,3 @@
-/* =========================================
-   ATELIER — SHOPPING APPLICATION
-   Vanilla JavaScript / LocalStorage
-========================================= */
-
-/* =========================================
-   01. PRODUCT DATA
-========================================= */
 
 const products = [
     {
@@ -131,10 +123,6 @@ const products = [
 ];
 
 
-/* =========================================
-   02. DOM REFERENCES
-========================================= */
-
 const productGrid = document.getElementById("productGrid");
 const sortSelect = document.getElementById("sortProducts");
 const productCount = document.getElementById("productCount");
@@ -150,9 +138,6 @@ const couponPage = document.getElementById("couponPage");
 const productFeedback = document.getElementById("productFeedback");
 
 
-/* =========================================
-   03. UTILITY FUNCTIONS
-========================================= */
 
 const currencyFormatter = new Intl.NumberFormat("en-IN", {
     style: "currency",
@@ -174,9 +159,6 @@ function getProductById(productId) {
 }
 
 
-/* =========================================
-   04. CART STORAGE
-========================================= */
 
 const CART_STORAGE_KEY = "atelierCart";
 
@@ -252,7 +234,7 @@ function getSortedProducts() {
             );
             break;
         default:
-            // Keep the original order for Featured.
+
             break;
     }
 
@@ -326,9 +308,7 @@ function renderProducts() {
 }
 
 
-/* =========================================
-   06. PRODUCT INTERACTIONS
-========================================= */
+
 
 function handleProductGridClick(event) {
     const sizeButton = event.target.closest(".size-option");
@@ -413,9 +393,6 @@ function showProductFeedback(message, withUndo = false) {
 }
 
 
-/* =========================================
-   07. CART RENDERING
-========================================= */
 
 function renderCart() {
     if (!cartItemsElement || !cartContentElement || !emptyCartElement) return;
@@ -501,9 +478,7 @@ function renderCart() {
 }
 
 
-/* =========================================
-   08. CART PRICE CALCULATIONS
-========================================= */
+
 
 function calculateCartPrices() {
     const { totalMrp, subtotal, productDiscount, coupon, couponDiscount, deliveryFee, totalPayable } = computeTotals();
@@ -551,9 +526,7 @@ function resetCartSummary() {
 }
 
 
-/* =========================================
-   09. CART INTERACTIONS
-========================================= */
+
 
 function handleCartClick(event) {
     const button = event.target.closest("[data-cart-action]");
@@ -587,9 +560,7 @@ function handleCartClick(event) {
 }
 
 
-/* =========================================
-   10. SIMPLE HASH-BASED NAVIGATION
-========================================= */
+
 
 function handlePageNavigation() {
     const route = window.location.hash || "#home";
@@ -619,9 +590,6 @@ function handlePageNavigation() {
 }
 
 
-/* =========================================
-   12. COUPONS, FILTERS & PRICING (shared by every screen)
-========================================= */
 
 const COUPONS = [
     { code: "FLAT200", title: "Flat ₹200 off", desc: "₹200 off on bags of ₹1,499 or more.", type: "flat", value: 200, minOrder: 1499, expiry: "2027-03-31" },
@@ -748,9 +716,7 @@ function renderCouponPage(message = "") {
         <div class="offer-grid">${rows.filter(r => r.issue).map(card).join("")}</div>`;
 }
 
-/* =========================================
-   13. CHECKOUT & PAYMENT (all mocked: nothing is stored or sent)
-========================================= */
+
 
 const BANKS = ["HDFC Bank", "SBI", "ICICI Bank", "Axis Bank", "Kotak", "Bank of Baroda", "PNB", "Canara Bank", "Yes Bank", "IDFC First"];
 const validators = {
@@ -873,9 +839,6 @@ function startPayment() {
     }, 1800);
 }
 
-/* =========================================
-   14. SUCCESS SCREEN
-========================================= */
 
 function renderSuccess() {
     const order = JSON.parse(localStorage.getItem(ORDER_KEY) || "null");
@@ -890,9 +853,6 @@ function renderSuccess() {
         <button type="button" class="flow-btn" data-flow="done">CONTINUE SHOPPING</button></div>`;
 }
 
-/* =========================================
-   15. EVENTS FOR THE NEW SCREENS
-========================================= */
 
 const flowActions = {
     removeCoupon: () => { clearCoupon(); renderCart(); },
@@ -968,9 +928,6 @@ function initFlow() {
     });
 }
 
-/* =========================================
-   11. APPLICATION INITIALIZATION
-========================================= */
 
 function initializeApp() {
     const requiredElements = [
