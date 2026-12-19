@@ -1,0 +1,36 @@
+# Cotton & Co. 
+
+A modern, responsive fashion e-commerce storefront.
+
+## Features
+
+- **Homepage:** Fashion categories, promotional banners and navigation.
+- **Product Listing:** Product cards, sorting, pricing and size selection.
+- **Shopping Cart:** Quantity management, product removal and automatic price calculations.
+- **Coupons:** Discount codes, eligibility checks and coupon validation.
+- **Checkout:** Delivery address and multiple mock payment options.
+- **Order Success:** Order confirmation and purchase summary.
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage
+
+## Getting Started
+
+1. Clone the repository.
+2. Open the project in VS Code.
+3. Run `index.html` using Live Server or using any web brower.
+
+## Note
+
+**
+- This is a frontend demonstration project.
+- Products, coupons and payments are mocked. 
+- No real transactions are processed.
+  **
+
+---
+
