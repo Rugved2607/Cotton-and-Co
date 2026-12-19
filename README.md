@@ -2,6 +2,7 @@
 
 A modern, responsive fashion e-commerce storefront.
 **Live Demo:** https://cotton-and-co.netlify.app/#home
+**Video: **https://drive.google.com/file/d/1L6NqE1bW3SNPLjdhg03LNZ50FThqvWhM/view?usp=sharing
 
 ## Features
 
