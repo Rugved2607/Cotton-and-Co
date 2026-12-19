@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#faf9f6">
+    <title>Cotton & Co — Discover Your Style</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header"> 
+        <div class="shipping-bar">
+            FREE SHIPPING ON ORDERS ABOVE ₹999
+        </div>
+
+        <div class="header-main">
+            <details class="mobile-menu">
+                <summary aria-label="Open navigation menu">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 7h18M3 12h18M3 17h18"></path>
+                    </svg>
+                    <span>MENU</span>
+                </summary>
+                <div class="mobile-menu-panel">
+                    <a href="#shop">New In</a>
+                    <a href="#shop">Clothing</a>
+                    <a href="#shop">Dresses</a>
+                    <a href="#shop">Tops</a>
+                    <a href="#shop">Trousers</a>
+                    <a href="#shop">Accessories</a>
+                    <a href="#shop" class="sale-link">Sale</a>
+                </div>
+            </details>
+
+            <a href="#home" class="brand-logo" aria-label="Cotton & Co">
+                Cotton & Co<span>.</span>
+            </a>
+
+            <div class="header-actions">
+                <a href="#shop" aria-label="Browse products">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="10.8" cy="10.8" r="7"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                </a>
+                <a href="#home" aria-label="My account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="4"></circle>
+                        <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"></path>
+                    </svg>
+                </a>
+                <a href="#home" aria-label="Wishlist">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.8 8.8c0 5.5-8.8 11-8.8 11s-8.8-5.5-8.8-11A4.6 4.6 0 0 1 12 6.2a4.6 4.6 0 0 1 8.8 2.6Z"></path>
+                    </svg>
+                </a>
+                <a href="#cart" class="bag-icon" aria-label="Shopping bag, 0 items">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 8h16l-1 13H5L4 8Z"></path>
+                        <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+                    </svg>
+                    <span class="bag-count">0</span>
+                </a>
+            </div>
+        </div>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="#shop">NEW IN</a>
+                    <div class="mega-menu">
+                        <div class="mega-column">
+                            <h4>NEW ARRIVALS</h4>
+                            <a href="#shop">Shop All New In</a>
+                            <a href="#shop">New Dresses</a>
+                            <a href="#shop">New Tops</a>
+                            <a href="#shop">New Trousers</a>
+                        </div>
+                        <div class="mega-column">
+                            <h4>TRENDING</h4>
+                            <a href="#shop">Everyday Essentials</a>
+                            <a href="#shop">The Denim Edit</a>
+                            <a href="#shop">Minimal Classics</a>
+                            <a href="#shop">Weekend Style</a>
+                        </div>
+                        <div class="mega-feature">
+                            <span>JUST ARRIVED</span>
+                            <h3>Discover the<br>new collection.</h3>
+                            <a href="#shop">EXPLORE NOW ↗</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#shop">CLOTHING</a>
+                    <div class="mega-menu">
+                        <div class="mega-column">
+                            <h4>CATEGORIES</h4>
+                            <a href="#shop">Shop All Clothing</a>
+                            <a href="#shop">Dresses</a>
+                            <a href="#shop">Tops &amp; Blouses</a>
+                            <a href="#shop">Shirts</a>
+                            <a href="#shop">Trousers</a>
+                        </div>
+                        <div class="mega-column">
+                            <h4>COLLECTIONS</h4>
+                            <a href="#shop">Everyday Wear</a>
+                            <a href="#shop">Workwear</a>
+                            <a href="#shop">Partywear</a>
+                            <a href="#shop">Co-ord Sets</a>
+                        </div>
+                        <div class="mega-column">
+                            <h4>DISCOVER</h4>
+                            <a href="#shop">Bestsellers</a>
+                            <a href="#shop">Editor's Picks</a>
+                            <a href="#shop">Trending Now</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="#shop">DRESSES</a></li>
+                <li class="nav-item"><a href="#shop">TOPS</a></li>
+                <li class="nav-item"><a href="#shop">TROUSERS</a></li>
+                <li class="nav-item"><a href="#shop">ACCESSORIES</a></li>
+                <li class="nav-item"><a href="#shop" class="sale-link">SALE</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home/category posters -->
+        <section class="category-section page-home" id="categorySection">
+            <div class="section-heading">
+                <p>CURATED FOR YOUR STYLE</p>
+                <h2>EXPLORE THE COLLECTION</h2>
+            </div>
+
+            <div class="poster-grid">
+                <a href="#shop" class="poster poster-new">
+                    <div class="poster-content">
+                        <span>JUST ARRIVED</span>
+                        <h2>NEW<br>ARRIVALS</h2>
+                        <p>Discover the latest collection</p>
+                        <span class="shop-link">SHOP NOW ↗</span>
+                    </div>
+                </a>
+                <a href="#shop" class="poster poster-dresses">
+                    <div class="poster-content">
+                        <span>TIMELESS ELEGANCE</span>
+                        <h2>THE<br>DRESS EDIT</h2>
+                        <p>Find your perfect silhouette</p>
+                        <span class="shop-link">SHOP NOW ↗</span>
+                    </div>
+                </a>
+                <a href="#shop" class="poster poster-street">
+                    <div class="poster-content">
+                        <span>EXPRESS YOURSELF</span>
+                        <h2>STREET<br>STYLE</h2>
+                        <p>Everyday looks, redefined</p>
+                        <span class="shop-link">SHOP NOW ↗</span>
+                    </div>
+                </a>
+                <a href="#shop" class="poster poster-accessories">
+                    <div class="poster-content">
+                        <span>THE FINISHING TOUCH</span>
+                        <h2>ACCESSORIES</h2>
+                        <p>Details that make a difference</p>
+                        <span class="shop-link">SHOP NOW ↗</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Men's T-shirt collection -->
+        <section class="collection-section page-home" id="mens-tshirts">
+            <div class="collection-breadcrumb">HOME / MEN / T-SHIRTS</div>
+            <div class="collection-heading">
+                <p class="collection-eyebrow">THE EVERYDAY ESSENTIALS</p>
+                <h1>Men's T-Shirts</h1>
+                <p>Elevate your everyday style with our latest collection.</p>
+            </div>
+
+            <div class="collection-toolbar">
+                <span id="productCount">12 PRODUCTS</span>
+                <div class="filter-container">
+                    <input id="searchProducts" type="search" placeholder="SEARCH" aria-label="Search products">
+                    <label for="filterBrand">BRAND:</label>
+                    <select id="filterBrand"><option value="all">All</option></select>
+                </div>
+                <div class="sort-container">
+                    <label for="sortProducts">SORT BY:</label>
+                    <select id="sortProducts">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="discount">Biggest Discount</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        </section>
+
+        <!-- Editorial shopping bag -->
+        <section class="cart-page" id="cartPage" hidden>
+            <div class="cart-breadcrumb">Cotton & Co / SHOPPING BAG</div>
+
+            <div class="cart-heading">
+                <div>
+                    <p class="cart-eyebrow">Cotton & Co / YOUR SELECTION</p>
+                    <h1>Your edit<span>.</span></h1>
+                    <p class="cart-subtitle">A collection of pieces chosen just for you.</p>
+                </div>
+                <div class="cart-heading-meta">
+                    <span id="cartItemCountLabel">0 PIECES</span>
+                    <a href="#shop" class="continue-link">KEEP EXPLORING ↗</a>
+                </div>
+            </div>
+
+            <div class="cart-steps" aria-label="Checkout progress">
+                <span class="active-step">01 BAG</span>
+                <span>02 COUPONS</span>
+                <span>03 CHECKOUT</span>
+            </div>
+
+            <div class="cart-delivery-message" id="deliveryMessage" role="status"></div>
+
+            <div class="cart-layout" id="cartContent">
+                <div class="cart-items-column">
+                    <div class="cart-column-heading">
+                        <span>YOUR PIECES</span>
+                        <span>QUANTITY</span>
+                        <span>TOTAL</span>
+                    </div>
+                    <div id="cartItems"></div>
+                    <a href="#shop" class="back-shopping">← BACK TO THE COLLECTION</a>
+                </div>
+
+                <aside class="cart-summary">
+                    <div class="summary-topline">
+                        <span>Cotton & Co / ORDER NOTE</span>
+                        <span>01</span>
+                    </div>
+                    <h2>Your order,<br>beautifully sorted.</h2>
+
+                    <div class="summary-row">
+                        <span>Total MRP</span>
+                        <span id="cartMrp">₹0</span>
+                    </div>
+                    <div class="summary-row discount-row">
+                        <span>Product savings</span>
+                        <span id="cartProductDiscount">-₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cartSubtotal">₹0</span>
+                    </div>
+
+                    <div class="cart-coupon" id="couponBox"></div>
+
+                    <div class="summary-row">
+                        <span>Coupon savings</span>
+                        <span id="cartCouponDiscount">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery</span>
+                        <span id="cartDelivery">₹49</span>
+                    </div>
+                    <p class="saving-note" id="savingNote"></p>
+                    <div class="summary-divider"></div>
+                    <p class="total-caption">YOUR FINAL TOTAL</p>
+                    <div class="summary-total">
+                        <strong>Amount payable</strong>
+                        <strong id="cartTotal">₹0</strong>
+                    </div>
+                    <p class="tax-note">Inclusive of all applicable taxes.</p>
+                    <a href="#checkout" class="checkout-button">PROCEED TO CHECKOUT ↗</a>
+                    <p class="secure-note">MADE FOR YOU · MOCK CHECKOUT</p>
+                </aside>
+            </div>
+
+            <div class="empty-cart" id="emptyCart" hidden>
+                <div class="empty-cart-icon" aria-hidden="true">♡</div>
+                <h2>Your edit is waiting to begin.</h2>
+                <p>There are no pieces in your bag just yet. Explore the collection and find something you love.</p>
+                <a href="#shop" class="empty-shopping-button">EXPLORE THE COLLECTION ↗</a>
+            </div>
+        </section>
+
+
+        <section class="flow-page" id="couponPage" hidden></section>
+        <section class="flow-page" id="checkoutPage" hidden></section>
+        <section class="flow-page" id="successPage" hidden></section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made with ❤️ by Rugved Deshpande</p>
+        <span>Cotton & Co · A LITTLE MORE PERSONAL</span>
+    </footer>
+
+    <div class="product-feedback" id="productFeedback" role="status" aria-live="polite"></div>
+
+</body>
+</html>
