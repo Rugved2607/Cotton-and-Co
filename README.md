@@ -22,7 +22,7 @@ A modern, responsive fashion e-commerce storefront.
 
 1. Clone the repository.
 2. Open the project in VS Code.
-3. Run `index.html` using Live Server or using any web brower.
+3. Run `index.html` using Live Server or using any web browser.
 
 ## Note
 
