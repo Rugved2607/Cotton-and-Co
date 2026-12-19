@@ -26,11 +26,9 @@ A modern, responsive fashion e-commerce storefront.
 
 ## Note
 
-**
 - This is a frontend demonstration project.
 - Products, coupons and payments are mocked. 
 - No real transactions are processed.
-  **
 
 ---
 
